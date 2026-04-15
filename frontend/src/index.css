@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg: #eaf7fd;
+  --panel: rgba(255, 255, 255, 0.72);
+  --stroke: rgba(0, 95, 130, 0.12);
+  --text: #12303d;
+  --brand: #0079a8;
+  --brand-deep: #005f82;
+  --brand-soft: #d5ecf5;
+  --shadow: 0 24px 60px rgba(0, 95, 130, 0.12);
+  font-family: 'Montserrat', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(148, 225, 255, 0.65), transparent 28%),
+    radial-gradient(circle at 85% 15%, rgba(0, 121, 168, 0.16), transparent 24%),
+    linear-gradient(180deg, #f8fdff 0%, #eef9fd 45%, #e6f5fb 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: var(--panel);
+  border: 1px solid var(--stroke);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.mesh-card {
+  background:
+    linear-gradient(135deg, rgba(0, 121, 168, 0.96), rgba(0, 95, 130, 0.92)),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.12), transparent 70%);
+}
+
+.section-title {
+  letter-spacing: -0.04em;
+}
+
+.field {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(0, 95, 130, 0.16);
+  background: rgba(255, 255, 255, 0.86);
+  padding: 0.85rem 1rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field:focus {
+  border-color: rgba(0, 121, 168, 0.55);
+  box-shadow: 0 0 0 4px rgba(0, 121, 168, 0.08);
+  transform: translateY(-1px);
+}
+
+.field-error {
+  border-color: rgba(225, 29, 72, 0.7);
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.08);
+}
+
+.field-error:focus {
+  border-color: rgba(225, 29, 72, 0.8);
+  box-shadow: 0 0 0 4px rgba(225, 29, 72, 0.14);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 999px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.table-scroll table {
+  min-width: 100%;
+  border-collapse: collapse;
+}
+
+.table-scroll th,
+.table-scroll td {
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(0, 95, 130, 0.1);
+  padding: 0.95rem 0.85rem;
+  text-align: left;
+}
