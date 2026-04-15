@@ -54,7 +54,7 @@ const HomePage = () => (
       <section className='public-hero-row'>
         <div className='public-banner'>
           <h1>
-            Pledge To Become lfkja;klfja
+            Pledge To Become
             <br />A Donor
           </h1>
           <h3>
